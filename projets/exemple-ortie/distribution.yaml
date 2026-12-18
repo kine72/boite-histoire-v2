@@ -6,28 +6,35 @@
 # Dans tous les cas, une prise déposée dans voix/prises/ remplace la voix Edge
 # pour cette réplique (noms de fichiers attendus : a-enregistrer.md).
 #
-# Voix françaises Edge testées le 18/12/2026 : fr-FR-HenriNeural, fr-FR-DeniseNeural,
-# fr-FR-EloiseNeural (voix d'enfant), fr-FR-RemyMultilingualNeural,
-# fr-FR-VivienneMultilingualNeural. Aussi : fr-CA-*, fr-BE-*, fr-CH-*.
+# ATTENTION : Edge ne sert que certaines voix. Une voix absente est remplacée
+# EN SILENCE par une voix par défaut. Constaté le 18/12/2026 : Denise, Eloise,
+# Vivienne sortaient toutes en Yvette ; Henri et Remy sortaient en Yves.
+# Voix françaises réellement distinctes (18/12/2026) :
+#   femmes : fr-FR-YvetteNeural, fr-BE-CharlineNeural, fr-CH-ArianeNeural, fr-CA-SylvieNeural
+#   hommes : fr-FR-YvesNeural, fr-BE-GerardNeural, fr-CA-AntoineNeural, fr-CA-JeanNeural, fr-CA-ThierryNeural
+# Pas de voix d'enfant : on monte la hauteur (+25 à +40 Hz).
+# Pour comparer : python -m tools.studio.voix_test
 
 personnages:
   NARRATEUR:
     moteur: edge
-    voix: fr-FR-RemyMultilingualNeural
+    voix: fr-FR-YvesNeural
     vitesse: -8%
   ORTIE:
     moteur: edge
-    voix: fr-FR-EloiseNeural
+    voix: fr-FR-YvetteNeural
+    hauteur: +25Hz
+    vitesse: +6%
   MAMIE_SAUGE:
     moteur: edge
-    voix: fr-FR-VivienneMultilingualNeural
+    voix: fr-BE-CharlineNeural
     vitesse: -12%
-    hauteur: -4Hz
+    hauteur: -8Hz
   RENARD:
     moteur: edge
-    voix: fr-FR-HenriNeural
-    vitesse: -10%
-    hauteur: -6Hz
+    voix: fr-CA-AntoineNeural
+    vitesse: -8%
+    hauteur: -4Hz
 
 # Indications de jeu utilisables entre parenthèses : ORTIE (chuchoté, inquiète): …
 # Edge ne connaît que vitesse / hauteur / volume : c'est une approximation.

@@ -51,6 +51,17 @@ async def _edge(texte: str, p: dict, dest: Path, essais: int = 3) -> None:
     raise RuntimeError(f"Edge TTS a échoué ({p['voix']}) : {derniere}")
 
 
+async def voix_disponibles() -> set[str] | None:
+    """Voix réellement servies par Edge. Une voix absente est remplacée en silence par une voix
+    par défaut (constaté le 18/12/2026 : toutes les voix fr-FR féminines sortaient en Yvette)."""
+    try:
+        import edge_tts
+        proxy = os.environ.get("HTTPS_PROXY") or os.environ.get("https_proxy")
+        return {v["ShortName"] for v in await edge_tts.list_voices(proxy=proxy)}
+    except Exception:
+        return None
+
+
 async def preparer(script: Script, dist: dict, projet: Path, seulement: set[int] | None = None,
                    paralleles: int = 4, journal=print) -> dict[int, dict]:
     """Renvoie {num: {fichier, duree, source, cle_prise}}."""
@@ -62,6 +73,13 @@ async def preparer(script: Script, dist: dict, projet: Path, seulement: set[int]
     index = json.loads(index_path.read_text()) if index_path.exists() else {}
     sem = asyncio.Semaphore(paralleles)
     resultat: dict[int, dict] = {}
+    dispo = await voix_disponibles()
+    if dispo:
+        for nom, perso in dist["personnages"].items():
+            v = perso.get("voix") or perso.get("voix_repli")
+            if v and v not in dispo:
+                journal(f"  ⚠ {nom} : la voix {v} n'est pas servie par Edge en ce moment, "
+                        f"elle sortira avec une voix par défaut (python -m tools.studio.voix_test)")
 
     async def une(r: Replique):
         p = parametres(r.perso, r.indications, dist)

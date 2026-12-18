@@ -29,9 +29,9 @@ Public : enfants de 5 et 9 ans, écoute sur Lunii, souvent le soir.
 
 ## 4. Les voix (distribution)
 
-Voix françaises disponibles et testées : `fr-FR-RemyMultilingualNeural` (narrateur chaleureux), `fr-FR-HenriNeural` (homme), `fr-FR-DeniseNeural` (femme), `fr-FR-VivienneMultilingualNeural` (femme, posée), `fr-FR-EloiseNeural` (**voix d'enfant**, à garder pour l'héroïne enfant). Accents : `fr-CA-*`, `fr-BE-*`, `fr-CH-*` — utiles pour différencier des créatures.
+Edge ne sert que certaines voix, et **remplace sans prévenir** une voix absente par une voix par défaut. Voix françaises réellement distinctes (vérifié le 18/12/2026) : femmes `fr-FR-YvetteNeural`, `fr-BE-CharlineNeural` (légère pointe belge), `fr-CH-ArianeNeural`, `fr-CA-SylvieNeural` (accent québécois) ; hommes `fr-FR-YvesNeural` (narrateur), `fr-BE-GerardNeural`, `fr-CA-AntoineNeural`, `fr-CA-JeanNeural`, `fr-CA-ThierryNeural`. **Pas de voix d'enfant** : Yvette avec hauteur +25 à +40 Hz. N'utilise pas Denise, Eloise, Vivienne, Henri ni Remy (ce sont des doublons d'Yvette et d'Yves). Le générateur affiche un avertissement si une voix n'est pas servie ; `python -m tools.studio.voix_test` produit un MP3 de comparaison.
 
-- Deux personnages qui se parlent ne partagent jamais la même voix. Si on manque de voix, varie `hauteur` (±6 Hz) et `vitesse` (±15 %) : au-delà, ça sonne faux.
+- Deux personnages qui se parlent ne partagent jamais la même voix. Si on manque de voix, varie `hauteur` et `vitesse` (±15 %). Au-delà de ±40 Hz, ça sonne faux.
 - Créature âgée ou grosse : hauteur -4 à -8 Hz, vitesse -10 %. Petite créature : +4 à +8 Hz, +5 à +10 %.
 - Le narrateur est en `moteur: edge` par défaut. Vincent enregistre parfois lui-même : il dépose ses prises, rien à changer dans le script.
 

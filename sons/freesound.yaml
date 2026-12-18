@@ -1,0 +1,95 @@
+# Sons à importer depuis Freesound (licence CC0 uniquement).
+# requete : mots-clés de recherche (anglais, c'est ce qui marche le mieux)
+# duree   : [min, max] en secondes pour filtrer les résultats
+# exclure : mots qui disqualifient un résultat s'ils sont dans son titre
+# max     : on ne garde que les N premières secondes
+# id      : (facultatif) numéro Freesound pour imposer un son précis
+#
+# Après import : python -m tools.studio.freesound
+
+foret_nuit:
+  type: ambiance
+  requete: night forest crickets ambience
+  duree: [40, 600]
+  exclure: [traffic, car, city, road, highway, bass, music, rain, voice, dog]
+foret_jour:
+  type: ambiance
+  requete: forest birds ambience
+  duree: [40, 600]
+  exclure: [traffic, car, city, road, highway, music, voice, rain]
+pluie:
+  type: ambiance
+  requete: gentle rain ambience
+  duree: [40, 600]
+  exclure: [traffic, car, city, thunder, music, voice, window, roof]
+vent:
+  type: ambiance
+  requete: wind howling ambience
+  duree: [40, 600]
+  exclure: [traffic, car, city, music, voice, microphone]
+feu_de_camp:
+  type: ambiance
+  requete: campfire crackling
+  duree: [30, 600]
+  exclure: [voice, music, people, talking, guitar]
+ruisseau:
+  type: ambiance
+  requete: small stream brook water
+  duree: [40, 600]
+  exclure: [traffic, car, city, music, voice]
+grotte:
+  type: ambiance
+  requete: cave water drops
+  duree: [30, 600]
+  exclure: [music, voice, traffic, starship, space, crash, sci, drone]
+porte_grince:
+  type: sfx
+  requete: door creak open wooden
+  duree: [0.8, 6]
+  exclure: [music, voice, metal]
+porte_ferme:
+  type: sfx
+  requete: wooden door close
+  duree: [0.4, 4]
+  exclure: [car, music, voice]
+pas_feuilles:
+  type: sfx
+  requete: footsteps dry leaves
+  duree: [2, 10]
+  exclure: [music, voice, snow, concrete]
+toc_toc:
+  type: sfx
+  requete: knocking wooden door
+  duree: [0.6, 5]
+  exclure: [music, voice, metal]
+magie:
+  type: sfx
+  requete: magic spell sparkle chime
+  duree: [0.8, 6]
+  exclure: [music, voice, laser]
+clochette:
+  type: sfx
+  requete: small bell ding
+  duree: [0.4, 5]
+  exclure: [music, voice, school, phone]
+plouf:
+  type: sfx
+  requete: small water splash
+  duree: [0.3, 4]
+  exclure: [music, voice, pool]
+grognement_doux:
+  type: sfx
+  requete: dog whimper
+  duree: [0.6, 5]
+  exclure: [music, voice, monster, zombie, human, dragon, dinosaur, bark]
+battement_ailes:
+  type: sfx
+  requete: bird wings flapping
+  duree: [1.5, 6]
+  exclure: [music, voice]
+theme_doux:
+  type: musique
+  requete: music box lullaby
+  duree: [20, 180]
+  exclure: [voice, creepy, horror, dark, distorted]
+  max: 120

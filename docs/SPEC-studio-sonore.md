@@ -368,4 +368,5 @@ Voix · Ambiance · SFX · Musique. Une ligne de temps par chapitre.
 - **Analyseur** : en Python uniquement (`tools/studio/script.py`). L'appli lira `rendu.json`, qui contient déjà tout ce qui est calculé, au lieu de réanalyser le script.
 - **Nom des prises** : `<perso>-<empreinte du texte>.wav`, listé dans `a-enregistrer.md`. Le nom ne change pas si on modifie d'autres répliques ; il change si on modifie le texte de cette réplique (et il faut alors la réenregistrer).
 - **Indications** : seuls `edge` et `mix.gain` sont lus. `azure` et `chatterbox` sont ignorés.
-- **Sons de départ** : fabriqués par synthèse (`tools/studio/sons_synthese.py`, CC0) car Freesound n'est pas accessible d'ici. À remplacer par de vrais enregistrements en gardant les mêmes identifiants.
+- **Sons** : importés de Freesound en CC0 (`tools/studio/freesound.py`, réglages dans `sons/freesound.yaml`). Aperçus haute qualité (MP3 128 kbit/s), normalisés : ambiances -20 LUFS, bruitages -16 LUFS, musique -18 LUFS. Sons synthétiques de secours : `tools/studio/sons_synthese.py`.
+- **Voix Edge** : seules certaines voix sont servies ; les autres sont remplacées sans erreur par une voix par défaut. Le générateur vérifie la liste à chaque lancement. Échantillonneur : `tools/studio/voix_test.py`.

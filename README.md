@@ -60,7 +60,22 @@ La génération écrit `a-enregistrer.md` : une ligne par réplique avec le nom 
 
 ### Bibliothèque de sons
 
-`sons/catalogue.json` liste les sons disponibles. Les sons de départ sont **synthétiques** (dépannage, CC0, recréés par `python -m tools.studio.sons_synthese`). Pour un vrai son : télécharge un fichier CC0 (Freesound…), convertis-le en OGG mono, remplace le fichier en gardant **le même identifiant**, et mets à jour `auteur`, `licence`, `source` dans le catalogue. Les sons CC-BY sont crédités automatiquement dans `sortie/credits.txt`.
+`sons/catalogue.json` liste les sons disponibles : de vrais enregistrements **Freesound sous licence CC0**, avec titre, auteur et lien pour chacun.
+
+```bash
+python -m tools.studio.freesound                  # importe les sons décrits dans sons/freesound.yaml
+python -m tools.studio.freesound pluie --forcer   # refait la pluie
+```
+
+Le script cherche sur freesound.org, garde le résultat CC0 le plus téléchargé qui respecte la durée et les mots exclus, télécharge l'aperçu haute qualité et le normalise. Un son ne te plaît pas : ajoute `id: <numéro freesound>` à son entrée dans `sons/freesound.yaml` et relance. Les sons synthétiques de dépannage restent disponibles via `python -m tools.studio.sons_synthese` (il ne remplace pas les sons Freesound).
+
+### Choisir les voix
+
+Edge ne sert que certaines voix et **remplace sans prévenir** une voix absente par une voix par défaut. Le générateur affiche un avertissement dans ce cas. Pour comparer des voix à l'oreille :
+
+```bash
+python -m tools.studio.voix_test        # MP3 avec propositions annoncées (enfant, grand-mère, renard)
+```
 
 ### Limites connues
 
