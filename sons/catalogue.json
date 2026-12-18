@@ -1,0 +1,239 @@
+{
+ "battement_ailes": {
+  "fichier": "sfx/battement_ailes.ogg",
+  "type": "sfx",
+  "boucle": false,
+  "duree": 1.6,
+  "licence": "CC0",
+  "auteur": "synthèse boite-histoire-v2",
+  "source": "tools/studio/sons_synthese.py",
+  "tags": [
+   "oiseau",
+   "ailes",
+   "envol"
+  ]
+ },
+ "clochette": {
+  "fichier": "sfx/clochette.ogg",
+  "type": "sfx",
+  "boucle": false,
+  "duree": 1.8,
+  "licence": "CC0",
+  "auteur": "synthèse boite-histoire-v2",
+  "source": "tools/studio/sons_synthese.py",
+  "tags": [
+   "cloche",
+   "tintement"
+  ]
+ },
+ "feu_de_camp": {
+  "fichier": "ambiances/feu_de_camp.ogg",
+  "type": "ambiance",
+  "boucle": true,
+  "duree": 40.0,
+  "licence": "CC0",
+  "auteur": "synthèse boite-histoire-v2",
+  "source": "tools/studio/sons_synthese.py",
+  "tags": [
+   "feu",
+   "cheminée",
+   "camp"
+  ]
+ },
+ "foret_jour": {
+  "fichier": "ambiances/foret_jour.ogg",
+  "type": "ambiance",
+  "boucle": true,
+  "duree": 40.0,
+  "licence": "CC0",
+  "auteur": "synthèse boite-histoire-v2",
+  "source": "tools/studio/sons_synthese.py",
+  "tags": [
+   "forêt",
+   "jour",
+   "oiseaux"
+  ]
+ },
+ "foret_nuit": {
+  "fichier": "ambiances/foret_nuit.ogg",
+  "type": "ambiance",
+  "boucle": true,
+  "duree": 40.0,
+  "licence": "CC0",
+  "auteur": "synthèse boite-histoire-v2",
+  "source": "tools/studio/sons_synthese.py",
+  "tags": [
+   "forêt",
+   "nuit",
+   "grillons"
+  ]
+ },
+ "grognement_doux": {
+  "fichier": "sfx/grognement_doux.ogg",
+  "type": "sfx",
+  "boucle": false,
+  "duree": 1.3,
+  "licence": "CC0",
+  "auteur": "synthèse boite-histoire-v2",
+  "source": "tools/studio/sons_synthese.py",
+  "tags": [
+   "animal",
+   "grognement",
+   "créature"
+  ]
+ },
+ "grotte": {
+  "fichier": "ambiances/grotte.ogg",
+  "type": "ambiance",
+  "boucle": true,
+  "duree": 40.0,
+  "licence": "CC0",
+  "auteur": "synthèse boite-histoire-v2",
+  "source": "tools/studio/sons_synthese.py",
+  "tags": [
+   "grotte",
+   "souterrain",
+   "gouttes",
+   "écho"
+  ]
+ },
+ "magie": {
+  "fichier": "sfx/magie.ogg",
+  "type": "sfx",
+  "boucle": false,
+  "duree": 2.5,
+  "licence": "CC0",
+  "auteur": "synthèse boite-histoire-v2",
+  "source": "tools/studio/sons_synthese.py",
+  "tags": [
+   "magie",
+   "sortilège",
+   "étincelles"
+  ]
+ },
+ "pas_feuilles": {
+  "fichier": "sfx/pas_feuilles.ogg",
+  "type": "sfx",
+  "boucle": false,
+  "duree": 2.6,
+  "licence": "CC0",
+  "auteur": "synthèse boite-histoire-v2",
+  "source": "tools/studio/sons_synthese.py",
+  "tags": [
+   "pas",
+   "marcher",
+   "feuilles"
+  ]
+ },
+ "plouf": {
+  "fichier": "sfx/plouf.ogg",
+  "type": "sfx",
+  "boucle": false,
+  "duree": 0.6,
+  "licence": "CC0",
+  "auteur": "synthèse boite-histoire-v2",
+  "source": "tools/studio/sons_synthese.py",
+  "tags": [
+   "eau",
+   "plouf",
+   "goutte"
+  ]
+ },
+ "pluie": {
+  "fichier": "ambiances/pluie.ogg",
+  "type": "ambiance",
+  "boucle": true,
+  "duree": 40.0,
+  "licence": "CC0",
+  "auteur": "synthèse boite-histoire-v2",
+  "source": "tools/studio/sons_synthese.py",
+  "tags": [
+   "pluie",
+   "averse"
+  ]
+ },
+ "porte_ferme": {
+  "fichier": "sfx/porte_ferme.ogg",
+  "type": "sfx",
+  "boucle": false,
+  "duree": 0.8,
+  "licence": "CC0",
+  "auteur": "synthèse boite-histoire-v2",
+  "source": "tools/studio/sons_synthese.py",
+  "tags": [
+   "porte",
+   "fermer",
+   "claquer"
+  ]
+ },
+ "porte_grince": {
+  "fichier": "sfx/porte_grince.ogg",
+  "type": "sfx",
+  "boucle": false,
+  "duree": 1.6,
+  "licence": "CC0",
+  "auteur": "synthèse boite-histoire-v2",
+  "source": "tools/studio/sons_synthese.py",
+  "tags": [
+   "porte",
+   "grincement",
+   "ouvrir"
+  ]
+ },
+ "ruisseau": {
+  "fichier": "ambiances/ruisseau.ogg",
+  "type": "ambiance",
+  "boucle": true,
+  "duree": 40.0,
+  "licence": "CC0",
+  "auteur": "synthèse boite-histoire-v2",
+  "source": "tools/studio/sons_synthese.py",
+  "tags": [
+   "eau",
+   "rivière",
+   "ruisseau"
+  ]
+ },
+ "theme_doux": {
+  "fichier": "musiques/theme_doux.ogg",
+  "type": "musique",
+  "boucle": false,
+  "duree": 15.44,
+  "licence": "CC0",
+  "auteur": "synthèse boite-histoire-v2",
+  "source": "tools/studio/sons_synthese.py",
+  "tags": [
+   "berceuse",
+   "générique",
+   "doux"
+  ]
+ },
+ "toc_toc": {
+  "fichier": "sfx/toc_toc.ogg",
+  "type": "sfx",
+  "boucle": false,
+  "duree": 1.4,
+  "licence": "CC0",
+  "auteur": "synthèse boite-histoire-v2",
+  "source": "tools/studio/sons_synthese.py",
+  "tags": [
+   "frapper",
+   "porte",
+   "toc"
+  ]
+ },
+ "vent": {
+  "fichier": "ambiances/vent.ogg",
+  "type": "ambiance",
+  "boucle": true,
+  "duree": 40.0,
+  "licence": "CC0",
+  "auteur": "synthèse boite-histoire-v2",
+  "source": "tools/studio/sons_synthese.py",
+  "tags": [
+   "vent",
+   "tempête",
+   "plaine"
+  ]
+ }
+}

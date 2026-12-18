@@ -1,0 +1,74 @@
+# Distribution des voix — Ortie, guérisseuse de créatures
+#
+# moteur: edge   → voix Edge TTS (gratuite, service Microsoft non officiel)
+# moteur: micro  → c'est toi qui enregistres ; en attendant, brouillon avec voix_repli
+#
+# Dans tous les cas, une prise déposée dans voix/prises/ remplace la voix Edge
+# pour cette réplique (noms de fichiers attendus : a-enregistrer.md).
+#
+# Voix françaises Edge testées le 18/12/2026 : fr-FR-HenriNeural, fr-FR-DeniseNeural,
+# fr-FR-EloiseNeural (voix d'enfant), fr-FR-RemyMultilingualNeural,
+# fr-FR-VivienneMultilingualNeural. Aussi : fr-CA-*, fr-BE-*, fr-CH-*.
+
+personnages:
+  NARRATEUR:
+    moteur: edge
+    voix: fr-FR-RemyMultilingualNeural
+    vitesse: -8%
+  ORTIE:
+    moteur: edge
+    voix: fr-FR-EloiseNeural
+  MAMIE_SAUGE:
+    moteur: edge
+    voix: fr-FR-VivienneMultilingualNeural
+    vitesse: -12%
+    hauteur: -4Hz
+  RENARD:
+    moteur: edge
+    voix: fr-FR-HenriNeural
+    vitesse: -10%
+    hauteur: -6Hz
+
+# Indications de jeu utilisables entre parenthèses : ORTIE (chuchoté, inquiète): …
+# Edge ne connaît que vitesse / hauteur / volume : c'est une approximation.
+# mix.gain compense au mixage (une voix chuchotée est plus faible).
+indications:
+  chuchoté:
+    edge: { vitesse: -12%, volume: -35%, hauteur: -2Hz }
+    mix: { gain: 5 }
+  doux:
+    edge: { vitesse: -10%, hauteur: -1Hz }
+  inquiète:
+    edge: { vitesse: +8%, hauteur: +3Hz }
+  inquiet:
+    edge: { vitesse: +8%, hauteur: +3Hz }
+  effrayée:
+    edge: { vitesse: +14%, hauteur: +5Hz }
+  effrayé:
+    edge: { vitesse: +14%, hauteur: +5Hz }
+  faible:
+    edge: { vitesse: -18%, volume: -20%, hauteur: -2Hz }
+    mix: { gain: 3 }
+  joyeuse:
+    edge: { vitesse: +6%, hauteur: +4Hz }
+  joyeux:
+    edge: { vitesse: +6%, hauteur: +4Hz }
+  triste:
+    edge: { vitesse: -15%, hauteur: -3Hz }
+  crié:
+    edge: { vitesse: +6%, volume: +25%, hauteur: +5Hz }
+    mix: { gain: -2 }
+  lent:
+    edge: { vitesse: -15% }
+  rapide:
+    edge: { vitesse: +15% }
+  mystérieux:
+    edge: { vitesse: -14%, hauteur: -3Hz }
+
+# Pauses (secondes) — facultatif
+rythme:
+  meme_perso: 0.35
+  changement: 0.6
+  narrateur_dialogue: 0.8
+  intro: 1.0
+  fin: 2.0

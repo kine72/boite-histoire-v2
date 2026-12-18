@@ -1,0 +1,11 @@
+node_modules/
+dist/
+
+# Studio sonore
+__pycache__/
+.pytest_cache/
+projets/*/voix/cache/
+projets/*/sortie/
+projets/*/voix/prises/
+projets/*/rendu.json
+projets/*/a-enregistrer.md
